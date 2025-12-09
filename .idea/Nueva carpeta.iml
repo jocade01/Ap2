@@ -9,6 +9,10 @@
       <excludeFolder url="file://$MODULE_DIR$/Docker DWES/Bloque_3/AP71/var" />
       <excludeFolder url="file://$MODULE_DIR$/Docker DWES/Bloque_3/AP71/vendor" />
       <excludeFolder url="file://$MODULE_DIR$/Docker DWES/Bloque_3/tienda_online/vendor" />
+      <excludeFolder url="file://$MODULE_DIR$/Docker DWES/Bloque_3/AP72/var" />
+      <excludeFolder url="file://$MODULE_DIR$/Docker DWES/Bloque_3/AP72/vendor" />
+      <excludeFolder url="file://$MODULE_DIR$/Docker DWES/Bloque_3/AP70/var" />
+      <excludeFolder url="file://$MODULE_DIR$/Docker DWES/Bloque_3/AP70/vendor" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
